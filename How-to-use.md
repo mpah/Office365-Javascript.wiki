@@ -12,9 +12,13 @@ Save the automatically generated client id. ​​
 Go to https://apps.dev.microsoft.com/#/appList​ to manage your App and set  the following 
 
 `"oauth2AllowImplicitFlow": true,`
+
 `"homepage": "http://localhost:8080/",`
+
 `"replyUrls": [`
+
         `"http://localhost:8080"`
+
     `],`
 
 
