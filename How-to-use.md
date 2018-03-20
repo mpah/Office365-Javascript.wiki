@@ -16,9 +16,7 @@ Go to https://apps.dev.microsoft.com/#/appList​ to manage your App and set  th
 `"homepage": "http://localhost:8080/",`
 
 `"replyUrls": [`
-
         `"http://localhost:8080"`
-
     `],`
 
 
